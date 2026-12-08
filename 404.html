@@ -3,12 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Redirigiendo…</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a0008">
+<title>Motores eléctricos | Multigroup</title>
 <script>
-  // Lleva al mismo archivo en la cuenta de la empresa, conservando el TAG del motor (?… y #…)
-  location.replace("https://multigroupestrategiademantenimiento.github.io" + location.pathname + location.search + location.hash);
+  /* Redirección permanente: los QR impresos con el link anterior
+     abren la misma ficha en el dashboard de Multigroup (conserva ?m=EM-xxxx). */
+  (function () {
+    var destino = "https://multigroupestrategiademantenimiento.github.io/motores/";
+    location.replace(destino + location.search + location.hash);
+  })();
 </script>
-<style>body{font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;color:#0b1f3a}</style>
+<style>
+  html,body{margin:0;height:100%}
+  body{display:flex;align-items:center;justify-content:center;background:#fff;
+       font:15px/1.4 Arial,Helvetica,sans-serif;color:#14161f}
+  .c{text-align:center;padding:24px}
+  .bar{width:56px;height:4px;background:#C8102E;margin:0 auto 14px;border-radius:2px}
+  a{color:#0B1F3A;font-weight:700}
+</style>
 </head>
-<body>Redirigiendo al dashboard de motores…</body>
+<body>
+  <div class="c">
+    <div class="bar"></div>
+    <div>Abriendo la ficha del motor…</div>
+    <noscript><p><a href="https://multigroupestrategiademantenimiento.github.io/motores/">Abrir dashboard de motores</a></p></noscript>
+  </div>
+</body>
 </html>
